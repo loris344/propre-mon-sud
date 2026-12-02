@@ -116,18 +116,6 @@ const CustomerReviews = memo(() => {
             ))}
           </div>
         </div>
-
-        {/* Note de bas de page */}
-        <div className="text-center mt-12">
-          <a
-            href={GOOGLE_REVIEWS_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-sm font-medium text-primary underline-offset-4 hover:underline"
-          >
-            Voir tous nos avis sur Google
-          </a>
-        </div>
       </div>
     </section>
   );
