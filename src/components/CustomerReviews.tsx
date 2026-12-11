@@ -3,7 +3,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Star, Quote } from "lucide-react";
 import { memo, useState, useEffect } from "react";
-import { REVIEWS, GOOGLE_REVIEWS_URL, GOOGLE_RATING } from "@/data/reviews";
+import { REVIEWS } from "@/data/reviews";
 
 const CustomerReviews = memo(() => {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -45,14 +45,6 @@ const CustomerReviews = memo(() => {
                  ))}
                </div>
              </div>
-             <a
-               href={GOOGLE_REVIEWS_URL}
-               target="_blank"
-               rel="noopener noreferrer"
-               className="text-muted-foreground underline-offset-4 hover:underline"
-             >
-               {GOOGLE_RATING.toFixed(1).replace(".", ",")}/5 · avis Google
-             </a>
            </div>
         </div>
 
